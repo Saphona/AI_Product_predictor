@@ -1,6 +1,7 @@
 # ProductIQ — AI Product Intelligence Platform
 
 > Stop guessing. Validate product ideas in seconds using AI analysis, trend signals, and a data-backed scoring engine.
+> Helps youu find potential new product ideas & generates images , pushes products & features which are liked by social media and it the end generates the IMAGES by ai
 
 ---
 
